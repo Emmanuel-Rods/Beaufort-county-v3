@@ -1,22 +1,16 @@
-const base = "https://wakecountync-energovpub.tylerhost.net/apps"; // No trailing slash
+const base = "https://beaufortcountysc-energovpub.tylerhost.net/apps"; // No trailing slash
 
-const dateOffset = 1; // 1 = yesterday
+const dateOffset = 10; // 1 = yesterday
 
 // statuses that need to pulled using daily.js
-const requiredStatuses = [
-  "Issued",
-  "In Review",
-  "On Hold",
-  "Pending Approval",
-  "Submitted",
-];
+const requiredStatuses = ["Issued"];
 
 // permit types
 const requiredSecondaryData = [
-  "Residential - New One- and Two-Family Dwelling",
-  "Commercial New Multi Family",
-  "Commercial New Building or Addition",
-  "Residential Addition",
+  "BMT-Building (Residential) - New Single Family",
+  "Building Residential New",
+  "Building Residential Addition",
+  "Building Commercial New",
 ];
 
 //status that need be updated

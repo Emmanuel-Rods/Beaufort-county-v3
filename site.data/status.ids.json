@@ -1,0 +1,80 @@
+{
+    "Result": [
+        {
+            "PermitStatusId": "a99088bd-b9ae-4f5e-b7cd-995dcfb12ac3",
+            "Name": "Complete",
+            "Description": "Complete.  This status means the permit work is completed, and approved."
+        },
+        {
+            "PermitStatusId": "b113179a-2691-c9af-5874-efa764ad06c4",
+            "Name": "CS Test",
+            "Description": "Christina's Test Permit Status"
+        },
+        {
+            "PermitStatusId": "fb9d361e-2484-4a59-a131-07547fcb44f0",
+            "Name": "Denied",
+            "Description": "Status used if the application has been denied and will not be issued"
+        },
+        {
+            "PermitStatusId": "486d9638-0665-4e42-80d7-070607fb046f",
+            "Name": "Expired",
+            "Description": "Expired.  This status is used when a permit has expired and some action is needed.  Our IAA will auto update expired permits this status.  This status DOESN'T prevent anything, a hold would be needed to do this, which our IAA will add."
+        },
+        {
+            "PermitStatusId": "dfc93764-3615-43db-95f6-733d56ea62b6",
+            "Name": "In Review",
+            "Description": "In Review.  This status is used when the permit is in plan review and not issued yet."
+        },
+        {
+            "PermitStatusId": "f8b6324d-f3b0-4efc-be19-e171ae0410d4",
+            "Name": "Issued",
+            "Description": "Issued.  This status means the permit work is in progress."
+        },
+        {
+            "PermitStatusId": "bd86d592-573d-4924-93a1-22cd7d8b1940",
+            "Name": "On Hold",
+            "Description": "On Hold.  This status is used if the permit work is on hold for some reason other than Stop Work Order which has its own status."
+        },
+        {
+            "PermitStatusId": "7427d4bd-e5fe-4147-85d0-3197310e771f",
+            "Name": "Plan Approval Expired",
+            "Description": "This status is used to delineate permits that have plans that have been approved, but the permit was never issued."
+        },
+        {
+            "PermitStatusId": "3a9c3324-906b-c862-bfe4-551e7fa7eb71",
+            "Name": "Refund",
+            "Description": "Refund.  This status should be used if the permit is no longer valid and is waiting refund"
+        },
+        {
+            "PermitStatusId": "ddf4cf3a-94ea-41dd-12e1-387431c309ef",
+            "Name": "Rejected",
+            "Description": "Rejected"
+        },
+        {
+            "PermitStatusId": "de2833ae-09cf-418b-abad-76db8f207e6a",
+            "Name": "Stop Work Order",
+            "Description": "Stop Work Order.  This status is used to identify a permit that is currently stopped due to a stop work order.  Adding the stop work order hold to a permit, will automatically update the permit status to \"Stop Work Order\""
+        },
+        {
+            "PermitStatusId": "85321406-0f14-49df-b0c1-f330822171fb",
+            "Name": "Submitted",
+            "Description": "Submitted. This status is used when a permit has been submitted (NOT online), but a plan reviewer hasn't begun the review yet."
+        },
+        {
+            "PermitStatusId": "3a7b84f0-4538-4a81-934f-d0ba3320af10",
+            "Name": "Submitted - Online",
+            "Description": "Submitted, Online.  This status is used as a default for online submissions that haven't had their review started yet."
+        },
+        {
+            "PermitStatusId": "b2cd9836-2368-412d-b584-40dfd4fe28c0",
+            "Name": "Void",
+            "Description": "Void.  This status should be used if the permit is no longer valid.  This status should be used instead of deleting the permit."
+        }
+    ],
+    "Success": true,
+    "ErrorMessage": "",
+    "ValidationErrorMessage": "",
+    "ConcurrencyErrorMessage": "",
+    "StatusCode": 200,
+    "BrokenRules": []
+}
