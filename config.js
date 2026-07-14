@@ -1,9 +1,9 @@
 const base = "https://beaufortcountysc-energovpub.tylerhost.net/apps"; // No trailing slash
 
-const dateOffset = 10; // 1 = yesterday
+const dateOffset = 2; // 1 = yesterday
 
 // statuses that need to pulled using daily.js
-const requiredStatuses = ["Issued"];
+const requiredStatuses = ["Issued", "Complete", "On Hold"]; // Issued , complete , on hold
 
 // permit types
 const requiredSecondaryData = [
